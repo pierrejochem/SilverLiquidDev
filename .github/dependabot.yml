@@ -14,7 +14,7 @@ updates:
         update-types: [minor, patch]
 
   # Docker image tags in docker-compose.yml (WordPress, MariaDB, wp-cli)
-  - package-ecosystem: docker
+  - package-ecosystem: docker-compose
     directory: /
     schedule:
       interval: weekly
